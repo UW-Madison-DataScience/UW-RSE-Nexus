@@ -1,0 +1,56 @@
+---
+title: "CHTC and Large-Scale Computing: An Introduction for RSEs"
+author: 
+  - name: Andrew Owen
+    email: aowen4@wisc.edu
+date: 2026-12-03
+date-format: long
+image: "/images/CHTC.png"
+categories: 
+  - CHTC
+  - Presentation 
+  - Compute
+  - Collaboration
+---
+
+## {{< meta title >}}
+
+At the Center for High Throughput Computing (CHTC; [chtc.cs.wisc.edu](https://chtc.cs.wisc.edu)),
+my colleagues and I have a lot of experience helping users make the transition from their laptop
+to large-scale computing systems.
+
+Most researchers we work with start with a simple program that runs fine on their laptop,
+but that simple proof-of-concept struggles when they need it to do **more**. Hesitant to change
+their code, they try to throw more resources at the problem and often reach out to CHTC for just
+such resources. But while large-scale computing systems provide more resources, they do so
+through fundamentally different paradigms than the reseacher's laptop.
+
+In this presentation, I review the plight of the researcher and describe the different ways that
+they can try scaling out their work, with a focus on the large-scale computing approaches we use at
+CHTC. I then share some opinions on how RSEs can write their programs to make the transition to
+large-scale systems easier. Finally, I introduce the resources that CHTC provides to the
+UW-Madison community.
+
+### Slides
+
+- [{{< meta title >}}](https://docs.google.com/presentation/d/19vuYRpg6hAsW3opCegL-OVIXzltNzcjdFMtf_38EaII/edit?usp=sharing)
+
+### Recording
+
+{{< video https://www.youtube.com/watch?v=IGBY64ukrKw >}}
+
+[https://www.youtube.com/watch?v=IGBY64ukrKw](https://www.youtube.com/watch?v=IGBY64ukrKw)
+
+## Questions?
+
+- **For questions about CHTC**, feel free to contact them at [chtc@cs.wisc.edu](mailto:chtc@cs.wisc.edu).
+- **For questions about this Nexus resource**, feel free to post to the [Nexus Q&A](https://github.com/UW-Madison-DataScience/UW-RSE-Nexus/discussions/categories/q-a) on GitHub.
+  We will improve materials on this website as additional questions come in.
+
+## See also
+
+- [CHTC on Nexus](/KB/Resources/CHTC.qmd): UW RSE Nexus guide to CHTC as a computing resource.
+- [CHTC website](https://chtc.cs.wisc.edu): Learn about everything CHTC does as a center.
+- [CHTC user portal](https://chtc.cs.wisc.edu/uw-research-computing/user-portal/): Information and guides for new and current users of CHTC.
+- [Request a CHTC Account](https://chtc.cs.wisc.edu/uw-research-computing/form/): Read the guide and complete the form to request a CHTC account.
+
